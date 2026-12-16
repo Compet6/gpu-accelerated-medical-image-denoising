@@ -1,0 +1,24 @@
+# Compiled files
+build/
+*.exe
+*.obj
+*.o
+*.lib
+*.exp
+*.pdb
+
+# Python environment
+.venv/
+.venv_old/
+__pycache__/
+*.pyc
+
+# VS Code
+.vscode/
+
+# Datasets
+data/original/*
+data/noisy/*
+
+# Generated intermediate images
+results/images/*
